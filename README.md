@@ -8,13 +8,9 @@
 
 <img src="https://raw.githubusercontent.com/ZYFUP/Kewen-Pulse/gallery/campus.jpg" width="100%" alt="从空中俯瞰科文学院，图书馆、水庭与林荫道沿中轴展开">
 
-<br><br>
-
-<a href="https://media.githubusercontent.com/media/ZYFUP/Kewen-Pulse/main/pulse.mp4"><strong>▶　观看影片</strong></a>　　·　　<a href="https://media.githubusercontent.com/media/ZYFUP/Kewen-Pulse/main/Kewen_Pulse_Cameras.glb"><strong>↓　下载校园模型</strong></a>
-
 </div>
 
-<br>
+https://github.com/user-attachments/assets/475b8b65-e8a7-41c8-adb9-0a03b756e3fe
 
 我们把建筑的轮廓、灯光的位置和镜头经过的轨迹都留在了画面里。你可以跟着音乐走完这一分钟，也可以打开模型，从自己最熟悉的地方出发。
 
