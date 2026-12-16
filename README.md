@@ -16,6 +16,8 @@
 
 <br>
 
+我们把建筑的轮廓、灯光的位置和镜头经过的轨迹都留在了画面里。你可以跟着音乐走完这一分钟，也可以打开模型，从自己最熟悉的地方出发。
+
 <table>
 <tr>
 <td width="50%"><img src="https://raw.githubusercontent.com/ZYFUP/Kewen-Pulse/gallery/gate.jpg" alt="校门正面"></td>
